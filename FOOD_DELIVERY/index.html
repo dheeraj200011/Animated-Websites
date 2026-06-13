@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Delivery Responsive Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- style css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- box icons -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+    <!-- owl carousel -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+    />
+
+    <!-- aos css -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  </head>
+  <body>
+    <!-- header & hero section -->
+
+    <section class="hero-section">
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <img src="./images/logo.png" alt="" />
+            <h3>Grocery</h3>
+          </div>
+
+          <div class="nav-links" id="nav">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Categories</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+          </div>
+
+          <div class="nav-btn">
+            <button class="btn signup">Sign up</button>
+            <a href=""><i class="bx bx-menu"></i></a>
+          </div>
+        </nav>
+
+        <!-- Hero -->
+
+        <div class="hero">
+          <!-- left side -->
+          <div class="left" data-aos="fade-right">
+            <div class="tag">
+              <i class="bx bxs-truck"></i>
+              Food Delivery Service & Restaurents
+            </div>
+
+            <h1 class="hero-heading">Get Fresh Grocery</h1>
+            <h2>Enjoy healthy life.</h2>
+
+            <div class="search">
+              <input type="text" placeholder="select category" />
+              <button>Shop Now</button>
+            </div>
+
+            <div class="subtext">Not yet mmeber? <span>Sign up now</span></div>
+
+            <div class="review">
+              <div class="avatars">
+                <img src="./images/t1.jpg" alt="" />
+                <img src="./images/t2.jpg" alt="" />
+                <img src="./images/t3.jpg" alt="" />
+              </div>
+
+              <div class="info">
+                <p>Our Happy Customers</p>
+                <span><i class="bx bxs-star"></i>4.5 (12.5k Reviews)</span>
+              </div>
+            </div>
+
+            <div class="apps">
+              <p>Download App</p>
+              <div class="store-buttons">
+                <img src="./images/googlePlay.svg" alt="" />
+                <img src="./images/appStore.svg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+
+          <div class="right" data-aos="fade-left">
+            <div class="circle-container">
+              <div class="circle"></div>
+              <div class="circle"></div>
+              <div class="circle"></div>
+            </div>
+
+            <div class="icon location">
+              <img src="./images/gps.png" alt="" />
+            </div>
+
+            <div class="icon food">
+              <img src="./images/tray.png" alt="" />
+            </div>
+            <img class="hero-img" src="./images/hero.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Section -->
+
+    <section class="appsection">
+      <div class="appContainer">
+        <div class="appleft" data-aos="fade-right">
+          <h1>Download <span>Our Online Grocery</span> Mobile App</h1>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni
+            ducimus fugit eligendi animi laboriosam earum.
+          </p>
+
+          <div class="usersData">
+            <div class="userData-content">
+              <h2>5 Millon+</h2>
+              <p>Worldwide Active Users</p>
+            </div>
+            <div class="userData-content">
+              <h2>1250+</h2>
+              <p>Categories</p>
+            </div>
+            <div class="userData-content">
+              <h2>8000+</h2>
+              <p>Products</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="appright" data-aos="fade-left">
+          <div class="appCard">
+            <h4>For iOS</h4>
+            <p>iOS 15.6+</p>
+            <button>Download App</button>
+            <img src="./images/qr.jpg" alt="" />
+            <div class="appCard-icon">
+              <img src="./images/apple-logo.png" alt="" />
+            </div>
+          </div>
+
+          <div class="appCard">
+            <h4>For Android</h4>
+            <p>Android 8.0+</p>
+            <button>Download App</button>
+            <img src="./images/qr.jpg" alt="" />
+            <div class="appCard-icon">
+              <img src="./images/android.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+
+    <section class="benefitSection">
+      <div class="benefit-container">
+        <div class="benefit-text" data-aos="zoom-in">
+          <p>BENEFITS OF GROCERY APP</p>
+          <h1>Exclusive Benefits of <span>Grocery App</span></h1>
+        </div>
+        <div class="benefit-cards">
+          <div class="benefitCard" data-aos="zoom-in">
+            <div class="cardImg">
+              <img src="./images/b1.png" alt="" />
+            </div>
+            <div class="cardText">
+              <h3>Order Tracking</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit,
+                rem!
+              </p>
+            </div>
+          </div>
+
+          <div class="benefitCard" data-aos="zoom-in">
+            <div class="cardImg">
+              <img src="./images/b2.png" alt="" />
+            </div>
+            <div class="cardText">
+              <h3>Secure Payments</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit,
+                rem!
+              </p>
+            </div>
+          </div>
+
+          <div class="benefitCard" data-aos="zoom-in">
+            <div class="cardImg">
+              <img src="./images/b3.png" alt="" />
+            </div>
+            <div class="cardText">
+              <h3>Exclusive Offers</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit,
+                rem!
+              </p>
+            </div>
+          </div>
+
+          <div class="benefitCard" data-aos="zoom-in">
+            <div class="cardImg">
+              <img src="./images/b4.png" alt="" />
+            </div>
+            <div class="cardText">
+              <h3>24x7 Support</h3>
+              <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit,
+                rem!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRACK APP Section -->
+    <section class="appDownloadSection">
+      <div class="appDownload">
+        <div class="downloadleft" data-aos="fade-left" data-aos-delay="100">
+          <div class="leftImg">
+            <img src="./images/track.png" alt="" />
+          </div>
+
+          <div class="track-icon">
+            <img src="./images/trackIcon1.png" alt="" />
+          </div>
+          <div class="track-icon">
+            <img src="./images/trackIcon2.png" alt="" />
+          </div>
+          <div class="track-icon">
+            <img src="./images/trackIcon3.png" alt="" />
+          </div>
+        </div>
+
+        <div class="downloadRight" data-aos="fade-right" data-aos-delay="100">
+          <div class="download-top-text">
+            <p>TRACK YOUR ORDERS</p>
+            <h1>
+              Shop and Stay <br />
+              <span>Updated on Your Order</span>
+            </h1>
+          </div>
+
+          <div class="download-pointers">
+            <p>
+              <i class="bx bxs-check-circle"></i>Lorem ipsum dolor sit amet.
+            </p>
+            <p>
+              <i class="bx bxs-check-circle"></i>Lorem ipsum dolor sit amet.
+            </p>
+            <p>
+              <i class="bx bxs-check-circle"></i>Lorem ipsum dolor sit amet.
+            </p>
+            <p>
+              <i class="bx bxs-check-circle"></i>Lorem ipsum dolor sit amet.
+            </p>
+          </div>
+
+          <button>Download App Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Seller Grocery -->
+
+    <section class="bestSellerContainer">
+      <div class="textContent">
+        <div class="leftText" data-aos="fade-right">
+          <p>BEST SELLER</p>
+          <h1>
+            Our Best Seller <br />
+            <span>Grocery Products</span>
+          </h1>
+        </div>
+
+        <div class="righttext" data-aos="fade-left">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa
+            nostrum consectetur quia dignissimos, maiores laborum odit. Nostrum
+            molestiae a repellendus sint velit illum repellat nesciunt ea
+            ducimus! Pariatur impedit autem voluptatum quo, assumenda
+            exercitationem, voluptates laudantium, unde quod omnis perspiciatis?
+          </p>
+        </div>
+      </div>
+
+      <div class="buttons" data-aos="fade-right">
+        <button class="btnsmall">All</button>
+        <button class="btnsmall">Fruits</button>
+        <button class="btnsmall">Vegetables</button>
+      </div>
+
+      <div class="itemCards">
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/product-1.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/product-2.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/product-3.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/v1.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/v2.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="items" data-aos="zoom-out">
+          <div class="image">
+            <div class="ratings">
+              <p><i class="bx bxs-star"></i> 4.8</p>
+            </div>
+            <img src="./images/v3.png" alt="" />
+          </div>
+          <div class="cardText">
+            <div class="cardtitle">
+              <p>
+                Strawberry <br />
+                <span>Fruits</span>
+              </p>
+              <p>$10.00</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="viewall">View All Fruits</button>
+      </div>
+    </section>
+
+    <!-- Our Stats -->
+
+    <section class="statsSection">
+      <div class="statsContainer">
+        <div class="statsCards" data-aos="fade-right">
+          <p><i class="bx bxs-user-account"></i></p>
+          <h2><span class="counter">1725</span>+</h2>
+          <p>Satisfied Clients</p>
+        </div>
+
+        <div class="statsCards" data-aos="fade-down">
+          <p><i class="bx bxs-box"></i></p>
+          <h2><span class="counter">362</span>+</h2>
+          <p>Active Products</p>
+        </div>
+
+        <div class="statsCards" data-aos="fade-down">
+          <p><i class="bx bxs-leaf"></i></p>
+          <h2><span class="counter">28</span>+</h2>
+          <p>Food Categories</p>
+        </div>
+
+        <div class="statsCards" data-aos="fade-left">
+          <p><i class="bx bxs-award"></i></p>
+          <h2><span class="counter">1800</span>+</h2>
+          <p>Awards Winning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works -->
+
+    <section class="workssection">
+      <div class="worksContainer">
+        <div class="worksleftContent" data-aos="fade-right">
+          <div class="toptext">
+            <p>HOW IT WORKS</p>
+            <h2>
+              Here's How Grocery <br />
+              <span>Delivery App Works</span>
+            </h2>
+          </div>
+
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Perspiciatis minus ea, eaque nesciunt vero earum perferendis rerum
+            atque corporis fuga.
+          </p>
+          <button class="viewall">Download App Now</button>
+        </div>
+        <div class="worksrightContent" data-aos="fade-left">
+          <div class="steps">
+            <div class="stepNumber active-step">1</div>
+
+            <div class="content">
+              <h4>User Registration</h4>
+              <p class="active">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                deserunt.
+              </p>
+            </div>
+          </div>
+
+          <div class="steps">
+            <div class="stepNumber">2</div>
+
+            <div class="content">
+              <h4>User Registration</h4>
+              <p class="hide">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                deserunt.
+              </p>
+            </div>
+          </div>
+
+          <div class="steps">
+            <div class="stepNumber">3</div>
+
+            <div class="content">
+              <h4>User Registration</h4>
+              <p class="hide">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                deserunt.
+              </p>
+            </div>
+          </div>
+
+          <div class="steps">
+            <div class="stepNumber">4</div>
+
+            <div class="content">
+              <h4>User Registration</h4>
+              <p class="hide">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                deserunt.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer love us -->
+
+    <section class="testimonialSection">
+      <div class="testimonialContainer">
+        <div class="top-text" data-aos="fade-down">
+          <p>Testimonials</p>
+          <h2>Why Customer <span>Love Us ?</span></h2>
+        </div>
+
+        <div class="testimonialCards" data-aos="fade-right">
+          <div class="owl-carousel">
+            <div class="item">
+              <i class="bx bxs-quote-alt-left"></i>
+              <p>
+                <span
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i
+                ></span>
+              </p>
+
+              <p>
+                <i
+                  >"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab
+                  voluptates veniam laborum quasi, necessitatibus at."</i
+                >
+              </p>
+
+              <div class="testimonialpeople">
+                <img src="./images/t3.jpg" alt="" />
+                <div class="testmonialPeople-text">
+                  <h4>Michelle Smith</h4>
+                  <p>CEO at Weblac</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <i class="bx bxs-quote-alt-left"></i>
+              <p>
+                <span
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i
+                ></span>
+              </p>
+
+              <p>
+                <i
+                  >"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab
+                  voluptates veniam laborum quasi, necessitatibus at."</i
+                >
+              </p>
+
+              <div class="testimonialpeople">
+                <img src="./images/t1.jpg" alt="" />
+                <div class="testmonialPeople-text">
+                  <h4>Michelle Smith</h4>
+                  <p>CEO at Weblac</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <i class="bx bxs-quote-alt-left"></i>
+              <p>
+                <span
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i
+                ></span>
+              </p>
+
+              <p>
+                <i
+                  >"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab
+                  voluptates veniam laborum quasi, necessitatibus at."</i
+                >
+              </p>
+
+              <div class="testimonialpeople">
+                <img src="./images/t2.jpg" alt="" />
+                <div class="testmonialPeople-text">
+                  <h4>Michelle Smith</h4>
+                  <p>CEO at Weblac</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <i class="bx bxs-quote-alt-left"></i>
+              <p>
+                <span
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i><i class="bx bxs-star"></i
+                  ><i class="bx bxs-star"></i
+                ></span>
+              </p>
+
+              <p>
+                <i
+                  >"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab
+                  voluptates veniam laborum quasi, necessitatibus at."</i
+                >
+              </p>
+
+              <div class="testimonialpeople">
+                <img src="./images/t3.jpg" alt="" />
+                <div class="testmonialPeople-text">
+                  <h4>Michelle Smith</h4>
+                  <p>CEO at Weblac</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog section -->
+
+    <section class="blogSection">
+      <div class="blogContainer">
+        <div class="blogText">
+          <div class="blogtextleft">
+            <p>BLOGS & NEWS</p>
+            <h1>Our Latest <span>Blog & News</span></h1>
+          </div>
+
+          <div class="blogtextright">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed
+              quaerat incidunt asperiores natus laborum facilis? Omnis dicta id
+              reprehenderit.
+            </p>
+          </div>
+        </div>
+
+        <div class="blogCards">
+          <div class="blogCard">
+            <img src="./images/blog1.jpg" alt="" />
+            <div class="blogCardContent">
+              <p>Grocery Delivery App</p>
+              <h4>Top 10 Reasons Our Grocery Delivery App</h4>
+              <div class="cardContentBottom">
+                <p><i class="bx bxs-user"></i> by Admin</p>
+                <p><i class="bx bxs-calendar"></i>23 Sep, 2023</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="blogCard">
+            <img src="./images/blog1.jpg" alt="" />
+            <div class="blogCardContent">
+              <p>Grocery Delivery App</p>
+              <h4>Top 10 Reasons Our Grocery Delivery App</h4>
+              <div class="cardContentBottom">
+                <p><i class="bx bxs-user"></i> by Admin</p>
+                <p><i class="bx bxs-calendar"></i>23 Sep, 2023</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="blogCard">
+            <img src="./images/blog1.jpg" alt="" />
+            <div class="blogCardContent">
+              <p>Grocery Delivery App</p>
+              <h4>Top 10 Reasons Our Grocery Delivery App</h4>
+              <div class="cardContentBottom">
+                <p><i class="bx bxs-user"></i> by Admin</p>
+                <p><i class="bx bxs-calendar"></i>23 Sep, 2023</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downlaod App Section -->
+    <section class="appdownloadSection">
+      <div class="downloadContainer">
+        <p>Your Source for Budget Friendly Grocery Delivery</p>
+        <h1>Download the App Now!</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto
+          ducimus accusamus explicabo non, tenetur eum!
+        </p>
+
+        <div class="downloadbtn">
+          <img src="./images/appStore.svg" alt="" />
+          <img src="./images/googlePlay.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <section class="footer">
+      <div class="footerContainer">
+        <div class="footer-cols">
+          <div class="col-1">
+            <div class="footer-logo">
+              <img src="./images/logo.png" alt="" />
+              <h4>Grocery</h4>
+            </div>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Possimus
+              ab ratione neque nobis adipisci consectetur.
+            </p>
+            <div class="social-icons">
+              <i class="bx bxl-facebook-circle"></i>
+              <i class="bx bxl-instagram"></i>
+              <i class="bx bxl-twitter"></i>
+              <i class="bx bxl-linkedin"></i>
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="footer-logo">
+              <h4>Company</h4>
+            </div>
+            <div class="footer-menu">
+              <p>Home</p>
+              <p>Features</p>
+              <p>Services</p>
+              <p>About Us</p>
+              <p>Contact Us</p>
+            </div>
+          </div>
+
+          <div class="col-3">
+            <div class="footer-logo">
+              <h4>Contact</h4>
+            </div>
+            <div class="footer-menu">
+              <p>(406) 555-0120</p>
+              <p>www.example.com</p>
+              <p>example@gmail.com</p>
+              <p>56,Rajar Goli,</p>
+              <p>Amborkhana, Syllhet</p>
+            </div>
+          </div>
+
+          <div class="col-4">
+            <div class="footer-logo">
+              <h4>Get the latest information</h4>
+            </div>
+            <div class="email-address">
+              <input type="text" placeholder="Email Address" />
+              <button>Send</button>
+            </div>
+          </div>
+        </div>
+
+        <hr class="hr" />
+
+        <div class="footer-bottom-text">
+          <p>Copyright @ Dheeraj Gupta. All Rights Reserved</p>
+          <p>User Terms & Conditions | Privacy Policy</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- aos js -->
+    <script src="http://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- jquery plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+
+    <!-- owl carousel js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <!-- script js -->
+    <script src="./script.js"></script>
+  </body>
+</html>
